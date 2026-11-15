@@ -1,0 +1,41 @@
+//using for each loop
+
+#include<iostream>
+using namespace std;
+
+// int main(){
+//     int A[2][3]={{1,2,3},{4,5,6}};
+//     for(auto &x:A)
+//     {
+//         for(auto &y:x)
+//         {
+//             cout<<y<<" ";
+//         }
+//        cout<<endl;
+//     }
+//     return 0;
+// }
+
+
+//taking input from user
+int main(){
+    int A[2][3];
+    
+    for(auto &x:A)
+    {
+        for(auto &y:x)
+        {
+            cin>>y;
+        }
+    }
+
+    for(auto &x:A)
+    {
+        for(auto &y:x)
+        {
+            cout<<y<<" ";
+        }
+        cout<<endl;
+    }
+    return 0;
+}
